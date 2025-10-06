@@ -1,0 +1,5 @@
+[
+  {"name":"Level 1 - Jalur Tengah","obstacles":[{"x":10,"y":10},{"x":11,"y":10},{"x":12,"y":10}]},
+  {"name":"Level 2 - Dinding Samping","obstacles":[{"x":0,"y":5},{"x":0,"y":6},{"x":29,"y":8},{"x":29,"y":9}]},
+  {"name":"Level 3 - Persegi Tengah","obstacles":[{"x":10,"y":10},{"x":11,"y":10},{"x":10,"y":11},{"x":11,"y":11}]}
+]
